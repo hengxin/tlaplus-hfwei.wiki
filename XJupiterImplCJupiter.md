@@ -16,3 +16,5 @@ To find such a refinement mapping, we have two major issues to solve.
 
 ## Performance
 
+## FIXME
+- [ ] TypeOK
