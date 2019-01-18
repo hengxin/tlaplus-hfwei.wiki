@@ -27,20 +27,25 @@
 
 | Protocol | Fairness | Property | Date | # Workers | Checking Time | Diameter | # States | # Distinct States | Symmetry for Char | Symmetry for Client |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AbsJupiter	| NO | TypeOK | 2018-12-08 | 10 | 00:00:41 | 19 | 50215  | 28307 | YES | NO |
+| AbsJupiterH	| NO | WLSpec | 2018-12-15 | 10 | 00:00:40 | 19 | 50215  | 28307 | YES | NO |
+| CJupiter | NO | Compactness | 2018-12-04 | 10 | 47s | 10 | 100425 | 56613 | NO  | NO |
+| CJupiter | NO | Compactness | 2018-12-04 | 10 | 45s | 19 | 50215  | 28307 | YES | NO |
+| CJupiterH | NO | WLSpec     | | 10 | | 19 | 50215  | 28307 | YES | NO |
+| CJupiterImplAbsJupiter | NO | AbsJ!Spec (NO) | 2018-12-14 | 10 | 00:00:41 | 19 | 50215  | 28307 | YES | NO |
+| XJupiter | YES | CSSync     | 2018-12-04 | 10 | 43s | 19 | 100425 | 56613 | NO  | NO |
+| XJupiter | NO  | CSSync     | 2018-12-04 | 10 | 42s | 19 | 50215  | 28307 | YES | NO |
+| XJupiterH | NO  | WLSpec    | | 10 | | 19 | 50215  | 28307 | YES | NO |
+| XJupiterExtended | NO  | CSSync     | 2018-12-15 | 6 | 00:00:16 | 19 | 50215  | 28307 | YES | NO |
+| XJupiterImplCJupiter | YES  | CJ!Spec (NO) | 2018-12-04 | 10 | 42s | 19 | 50215  | 28307 | YES | NO |
+| XJupiterImplCJupiter | YES  | CJ!Spec (NO) | 2018-12-04 | 10 | 45s | 19 | 100425 | 56613 | NO | NO |
 | AJupiter  | NO | QC	      | 2018-12-04 | 10 | 42s | 19 | 52845  | 24213 | NO | NO |
 | AJupiter  | NO | QC	      | 2018-12-04 | 10 | 41s | 19 | 26877  | 12409 | YES | NO |
 | AJupiterH | YES | WLSpec    | 2018-12-04 | 10 | 40s | 19 | 29621  | 14079 | YES | NO |
 | AJupiterH | NO  | WLSpec    | 2018-12-04 | 10 | 42s | 19 | 29621  | 14079 | YES | NO |
 | AJupiterH | NO  | WLSpec    | 2018-12-04 | 10 | 42s | 19 | 59163  | 28079 | NO  | NO |
-| XJupiter | YES | CSSync     | 2018-12-04 | 10 | 43s | 19 | 100425 | 56613 | NO  | NO |
-| XJupiter | NO  | CSSync     | 2018-12-04 | 10 | 42s | 19 | 50215  | 28307 | YES | NO |
-| CJupiter | NO | Compactness | 2018-12-04 | 10 | 47s | 10 | 100425 | 56613 | NO  | NO |
-| CJupiter | NO | Compactness | 2018-12-04 | 10 | 45s | 19 | 50215  | 28307 | YES | NO |
-| CJupiterImplAbsJupiter | NO | AbsJ!Spec (NO) | 2018-12-14 | 10 | 00:00:41 | 19 | 50215  | 28307 | YES | NO |
-| XJupiterImplCJupiter | YES  | CJ!Spec (NO) | 2018-12-04 | 10 | 42s | 19 | 50215  | 28307 | YES | NO |
-| XJupiterImplCJupiter | YES  | CJ!Spec (NO) | 2018-12-04 | 10 | 45s | 19 | 100425 | 56613 | NO | NO |
-| AbsJupiter	| NO | TypeOK | 2018-12-08 | 10 | 00:00:41 | 19 | 50215  | 28307 | YES | NO |
-| AbsJupiterH	| NO | WLSpec | 2018-12-15 | 10 | 00:00:40 | 19 | 50215  | 28307 | YES | NO |
+| AJupiterExtended | NO  | | | 10 | | 19 | | | YES | NO |
+| AJupiterImplXJupiter | NO  | | | 10 | | 19 | | | YES | NO |
 
 ## 2 Clients `{c1, c2}` + 3 Chars `{a, b, c}`
 
@@ -59,9 +64,10 @@
 ## 3 Clients `{c1, c2, c3}` + 2 Chars `{a, b}`
 | Protocol | Fairness | Property | Date | # Workers | Checking Time | Diameter | # States | # Distinct States | Symmetry for Char | Symmetry for Client |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| XJupiterImplCJupiter | NO | XCRefinement | 2018-12-12 | 10 | 09:55:46 | 33 | 206726218 | 74737027 | YES | NO |
+| CJupiterImplAbsJupiter | NO | AbsJ!Spec   | 2018-12-25 | 10 | 05:49:07 | 33 | 206726218 | 74737027 | YES | NO |
+| XJupiterImplCJupiter | NO | CJ!Spec | 2018-12-26 | 10 | 08:25:21 | 33 | 206726218 | 74737027 | YES | NO |
 
-## 3 Clients `{c1, c2, c3}` + 3 Chars `{a, b, c}`
+## 3 Clients `{c1, c2, c3}` + 3 Chars `{a, b, c}` [Bounded; State Constraints]
 | Protocol | Fairness | Property | Date | # Workers | Checking Time | Diameter | # States | # Distinct States | Symmetry for Char | Symmetry for Client |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
